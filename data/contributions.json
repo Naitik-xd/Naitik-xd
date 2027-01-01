@@ -1,6 +1,6 @@
 {
   "username": "Naitik-xd",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "total": 619,
   "active_days": 110,
   "current_streak": 41,
@@ -8,11 +8,6 @@
   "busiest_day": "Oct 10",
   "busiest_count": 30,
   "months": [
-    {
-      "month": "Jan",
-      "ym": "2026-01",
-      "count": 0
-    },
     {
       "month": "Feb",
       "ym": "2026-02",
@@ -67,14 +62,14 @@
       "month": "Dec",
       "ym": "2026-12",
       "count": 214
+    },
+    {
+      "month": "Jan",
+      "ym": "2027-01",
+      "count": 0
     }
   ],
   "days": [
-    {
-      "date": "2026-01-02",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2026-01-03",
       "count": 0,
@@ -1887,6 +1882,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
